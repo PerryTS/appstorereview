@@ -1,0 +1,32 @@
+{
+  "name": "perry-appstore-review",
+  "version": "0.1.0",
+  "description": "Native app store review prompt for Perry apps (iOS/Android)",
+  "license": "MIT",
+  "keywords": ["perry", "app-review", "store-review", "ios", "android"],
+  "main": "src/index.ts",
+  "perry": {
+    "nativeLibrary": {
+      "functions": [
+        { "name": "sb_appreview_request", "params": [], "returns": "f64" }
+      ],
+      "targets": {
+        "ios": {
+          "crate": "crate-ios",
+          "lib": "libperry_appreview.a",
+          "frameworks": ["StoreKit"]
+        },
+        "android": {
+          "crate": "crate-android",
+          "lib": "libperry_appreview.a",
+          "frameworks": []
+        },
+        "macos": {
+          "crate": "crate-ios",
+          "lib": "libperry_appreview.a",
+          "frameworks": ["StoreKit"]
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,9 @@
+[package]
+name = "perry-appreview"
+version = "0.1.0"
+edition = "2021"
+license = "MIT"
+description = "App store review prompt (iOS/macOS) for Perry native apps"
+
+[lib]
+crate-type = ["staticlib"]

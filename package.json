@@ -25,6 +25,11 @@
           "crate": "crate-ios",
           "lib": "libperry_appreview.a",
           "frameworks": ["StoreKit"]
+        },
+        "watchos": {
+          "crate": "crate-stub",
+          "lib": "libperry_appreview.a",
+          "frameworks": []
         }
       }
     }
